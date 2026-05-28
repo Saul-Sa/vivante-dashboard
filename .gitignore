@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Base de datos SQLite
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
